@@ -1,0 +1,14 @@
+C:\Users\Jeff\source\repos\HomeMaintenaceTrackerJson\HomeMaintenaceTrackerJson\bin\Debug\net8.0\HomeMaintenaceTrackerJson.exe
+C:\Users\Jeff\source\repos\HomeMaintenaceTrackerJson\HomeMaintenaceTrackerJson\bin\Debug\net8.0\HomeMaintenaceTrackerJson.deps.json
+C:\Users\Jeff\source\repos\HomeMaintenaceTrackerJson\HomeMaintenaceTrackerJson\bin\Debug\net8.0\HomeMaintenaceTrackerJson.runtimeconfig.json
+C:\Users\Jeff\source\repos\HomeMaintenaceTrackerJson\HomeMaintenaceTrackerJson\bin\Debug\net8.0\HomeMaintenaceTrackerJson.dll
+C:\Users\Jeff\source\repos\HomeMaintenaceTrackerJson\HomeMaintenaceTrackerJson\bin\Debug\net8.0\HomeMaintenaceTrackerJson.pdb
+C:\Users\Jeff\source\repos\HomeMaintenaceTrackerJson\HomeMaintenaceTrackerJson\obj\Debug\net8.0\HomeMaintenaceTrackerJson.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeff\source\repos\HomeMaintenaceTrackerJson\HomeMaintenaceTrackerJson\obj\Debug\net8.0\HomeMaintenaceTrackerJson.AssemblyInfoInputs.cache
+C:\Users\Jeff\source\repos\HomeMaintenaceTrackerJson\HomeMaintenaceTrackerJson\obj\Debug\net8.0\HomeMaintenaceTrackerJson.AssemblyInfo.cs
+C:\Users\Jeff\source\repos\HomeMaintenaceTrackerJson\HomeMaintenaceTrackerJson\obj\Debug\net8.0\HomeMaintenaceTrackerJson.csproj.CoreCompileInputs.cache
+C:\Users\Jeff\source\repos\HomeMaintenaceTrackerJson\HomeMaintenaceTrackerJson\obj\Debug\net8.0\HomeMaintenaceTrackerJson.dll
+C:\Users\Jeff\source\repos\HomeMaintenaceTrackerJson\HomeMaintenaceTrackerJson\obj\Debug\net8.0\refint\HomeMaintenaceTrackerJson.dll
+C:\Users\Jeff\source\repos\HomeMaintenaceTrackerJson\HomeMaintenaceTrackerJson\obj\Debug\net8.0\HomeMaintenaceTrackerJson.pdb
+C:\Users\Jeff\source\repos\HomeMaintenaceTrackerJson\HomeMaintenaceTrackerJson\obj\Debug\net8.0\HomeMaintenaceTrackerJson.genruntimeconfig.cache
+C:\Users\Jeff\source\repos\HomeMaintenaceTrackerJson\HomeMaintenaceTrackerJson\obj\Debug\net8.0\ref\HomeMaintenaceTrackerJson.dll
